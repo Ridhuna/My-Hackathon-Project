@@ -1,0 +1,203 @@
+```css
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
+
+* {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background:
+    radial-gradient(circle at 10% 10%, rgba(99, 102, 241, 0.12), transparent 30%),
+    radial-gradient(circle at 90% 90%, rgba(168, 85, 247, 0.10), transparent 30%),
+    #090d16;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Glass Card Styling */
+.card {
+  background: rgba(15, 23, 42, 0.78);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(99, 102, 241, 0.15);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.45),
+    0 8px 10px -6px rgba(0, 0, 0, 0.35);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  border-color: rgba(99, 102, 241, 0.30);
+  box-shadow:
+    0 25px 35px -10px rgba(0, 0, 0, 0.55),
+    0 0 25px rgba(99, 102, 241, 0.05);
+}
+
+/* Mood Button */
+.mood-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.mood-btn:hover {
+  transform: translateY(-3px);
+  border-color: rgba(99, 102, 241, 0.45);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Selected Mood */
+.mood-btn.selected {
+  background-color: rgba(99, 102, 241, 0.20) !important;
+  border-color: #6366f1 !important;
+  transform: translateY(-4px) scale(1.02);
+  box-shadow:
+    0 8px 20px rgba(99, 102, 241, 0.20),
+    0 0 18px rgba(99, 102, 241, 0.08);
+}
+
+/* Emoji animation */
+.mood-btn.selected span:first-child {
+  animation: moodBounce 0.45s ease;
+}
+
+@keyframes moodBounce {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.25);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Main buttons */
+button {
+  transition: all 0.25s ease;
+}
+
+button:not(:disabled):hover {
+  transform: translateY(-1px);
+}
+
+/* Save button glow */
+#saveMoodBtn {
+  box-shadow:
+    0 8px 20px rgba(99, 102, 241, 0.20);
+}
+
+#saveMoodBtn:hover {
+  box-shadow:
+    0 10px 25px rgba(99, 102, 241, 0.30);
+}
+
+/* Welcome icon */
+#welcomeView > div:first-child {
+  box-shadow:
+    0 0 35px rgba(99, 102, 241, 0.12);
+}
+
+/* Feature cards */
+#welcomeView .grid > div {
+  transition: all 0.25s ease;
+}
+
+#welcomeView .grid > div:hover {
+  transform: translateY(-3px);
+  border-color: rgba(99, 102, 241, 0.30);
+}
+
+/* Wellness Insight */
+.wellness-insight {
+  background:
+    linear-gradient(
+      135deg,
+      rgba(79, 70, 229, 0.15),
+      rgba(139, 92, 246, 0.08)
+    );
+  border: 1px solid rgba(129, 140, 248, 0.20);
+  border-radius: 1rem;
+  padding: 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.wellness-insight::before {
+  content: '';
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  right: -30px;
+  top: -30px;
+  background: rgba(129, 140, 248, 0.10);
+  border-radius: 50%;
+  filter: blur(20px);
+}
+
+/* History entries */
+#logsContainer > div {
+  transition: all 0.25s ease;
+}
+
+#logsContainer > div:hover {
+  transform: translateX(3px);
+  border-color: rgba(99, 102, 241, 0.25);
+}
+
+/* Chart card */
+#moodChart {
+  filter: drop-shadow(0 5px 10px rgba(99, 102, 241, 0.10));
+}
+
+/* Textarea focus */
+textarea:focus {
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.08);
+}
+
+/* SOS modal */
+#sosModal .card {
+  box-shadow:
+    0 25px 50px rgba(0, 0, 0, 0.60),
+    0 0 30px rgba(244, 63, 94, 0.08);
+}
+
+/* Header */
+header {
+  backdrop-filter: blur(12px);
+}
+
+/* Footer */
+footer {
+  opacity: 0.9;
+}
+
+/* Mobile improvements */
+@media (max-width: 500px) {
+
+  body {
+    padding: 0.75rem;
+  }
+
+  .card {
+    padding: 1.1rem;
+  }
+
+  .mood-btn {
+    padding: 0.6rem !important;
+  }
+
+  .mood-btn span:first-child {
+    font-size: 1.5rem;
+  }
+
+}
+```
